@@ -9,3 +9,6 @@
 - We will have to be quite careful about garbage collection
 
 3. do we want pass and play?
+
+## Class Diagram
+![class-diagram](https://user-images.githubusercontent.com/28850773/93211919-7813b780-f794-11ea-8aae-dccfcd2ebbee.png)
