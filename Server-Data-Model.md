@@ -24,7 +24,9 @@ This is the state we'll need for all the classes we need to implement.
 | `id` | `string` | ID of the room, was thinking of just randomly generating a 4-letter code |
 | `teamA` | `Team` | `Team` object representing one of the two teams |
 | `teamB` | `Team` | `Team` class representing the other team |
-| `phase` | `gamePhase` | enum representing the current phase of the game |
+| `phase` | `gamePhase`* | enum representing the current phase of the game |
+
+* `'team-a-coding' | 'team-a-guessing' | 'team-b-coding' | 'team-b-guessing' | 'tiebreaker-guess' | 'tiebreaker-reveal' | 'team-a-win' | 'team-b-win' `
 
 ### Team
 | Name | Type | Description |
