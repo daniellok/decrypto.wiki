@@ -21,8 +21,8 @@ The state and functions we'll need for each class in order to run a game
 
 #### Functions
 | Name | Type | Description |
-| ---- | ---- | ----------- |
-| `connectUserToRoom()` | `(userId, roomId) => void` | Takes a given user and connects them to the given room. Probably delegate most logic to the room itself, and this will just be used for routing |
+| ---- | ------- | ----------- |
+| `connectUserToRoom()` | `(userId, roomId) => void` | Takes a given user and connects them to the given room. We'd probably delegate most of the logic to the room itself, and this will just be used for routing |
 
 ### Room
 | Name | Type | Description |
