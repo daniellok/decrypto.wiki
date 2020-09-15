@@ -57,3 +57,4 @@ type gamePhase = 'team-a-coding'
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `id` | `string` | The player's nickname, which functions as an id within the context of the room |
+| `active` | `boolean` | Whether or not the user is still connected (e.g. they might disconnect and reconnect later, but if it's their turn to be codemaster they should be skipped) |
