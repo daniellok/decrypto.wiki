@@ -26,7 +26,7 @@ This is the state we'll need for all the classes we need to implement.
 | `teamB` | `Team` | `Team` class representing the other team |
 | `phase` | `gamePhase`* | enum representing the current phase of the game |
 
-```javascript
+```flow
 type gamePhase = 'team-a-coding' 
   | 'team-a-guessing' 
   | 'team-b-coding' 
