@@ -11,6 +11,8 @@
 3. do we want pass and play?
 
 ## Class Diagram
+This is the state we'll need for all the classes we need to implement.
+
 ### Server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
