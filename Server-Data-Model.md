@@ -47,11 +47,12 @@ type gamePhase = 'team-a-coding'
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `players` | `Map<string, Player>` | Map of all the players in the team. Keys of the map are the player IDs |
+| `codemaster` | `Player` | The team's current codemaster |
 | `words` | `Array<string>` | An array of length 4, representing the team's words |
 | `code` | `Array<number>` | An array of length 3, representing the current code (e.g. `[4, 1, 2]`) |
 | `clues` | `Array<string>` | An array of length 3, containing the codemaster's current clues |
 | `previousClues` | `Array<Array<string>>` | An array of length 4, containing all the previously given clues for each word |
-| `codemaster` | `Player` | The team's current codemaster |
+| `wordGuesses` | `Array<string>` | An array of length 4, representing the team's guesses for the other team's words in the event of a tiebreaker |
 
 ### Player
 | Name | Type | Description |
