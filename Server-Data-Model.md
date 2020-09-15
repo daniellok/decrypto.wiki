@@ -11,12 +11,18 @@
 3. do we want pass and play?
 
 ## Class Diagram
-This is the state we'll need for all the classes we need to implement.
+The state and functions we'll need for each class in order to run a game
 
 ### Server
+#### State
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `rooms` | `Map<string, Room>` | List of all the current rooms in the server. Keys of the map are the room IDs |
+
+#### Functions
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `connectUserToRoom()` | `(userId, roomId) => void` | Takes a given user and connects them to the given room. Probably delegate most logic to the room itself, and this will just be used for routing |
 
 ### Room
 | Name | Type | Description |
