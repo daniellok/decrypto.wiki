@@ -14,7 +14,27 @@
 ### Server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| rooms | Array<Room> | List of all the current rooms in the server |
-| Content Cell  | Content Cell  | |
+| `rooms` | `Map<string, Room>` | List of all the current rooms in the server. Keys of the map are the room IDs |
 
-![class-diagram](https://user-images.githubusercontent.com/28850773/93211919-7813b780-f794-11ea-8aae-dccfcd2ebbee.png)
+### Room
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `id` | `string` | ID of the room, was thinking of just randomly generating a 4-letter code |
+| `teamA` | `Team` | `Team` object representing one of the two teams |
+| `teamB` | `Team` | `Team` class representing the other team |
+| `phase` | `gamePhase` | enum representing the current phase of the game |
+
+### Team
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `players` | `Map<string, Player>` | Map of all the players in the team. Keys of the map are the player IDs |
+| `words` | `Array<string>` | An array of length 4, representing the team's words |
+| `code` | `Array<number>` | An array of length 3, representing the current code (e.g. `[4, 1, 2]`) |
+| `clues` | `Array<string>` | An array of length 3, containing the codemaster's current clues |
+| `previousClues` | `Array<Array<string>>` | An array of length 4, containing all the previously given clues for each word |
+| `codemaster` | `Player` | The team's current codemaster |
+
+### Player
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `id` | `string` | The player's nickname, which functions as an id within the context of the room |
