@@ -11,4 +11,10 @@
 3. do we want pass and play?
 
 ## Class Diagram
+### Server
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| rooms | Array<Room> | List of all the current rooms in the server |
+| Content Cell  | Content Cell  | |
+
 ![class-diagram](https://user-images.githubusercontent.com/28850773/93211919-7813b780-f794-11ea-8aae-dccfcd2ebbee.png)
