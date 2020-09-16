@@ -3,14 +3,14 @@
 TBD
 
 # Tech Stack
-1. Server:
-  - Language: JS (Node.js)
-  - Framework: Express
-  - Client-server Communication: Websockets (Socket.IO)
+## Server:
+- __Language__: JS (Node.js)
+- __Framework__: Express
+- __Client-server communication__: Websockets (Socket.IO)
 
-2. Client:
-  - Language: JSX with Flow
-  - Framework: React
+## Client:
+- __Language__: JSX with Flow
+- __Framework__: React
 
 # Tools
 ## Building the Project
