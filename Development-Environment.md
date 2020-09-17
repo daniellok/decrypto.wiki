@@ -30,7 +30,23 @@ This folder is for all the assets we want to be available on the client-side. Th
 
 ## Code Quality
 1. Prettier
+  - This is a code formatting tool. Instead of manually following style guides, we can just run `prettier` before we commit the code, and everything will be formatted nicely.
 2. Flow
+  - Flow is a static type-checker and a way to write type annotations in our code. JS (and the web in general) is notorious for everything being untyped and hard to figure out. With Flow, we can write stuff like:
+```javascript
+type Props = {
+  name: string,
+};
+
+function MainPage(props: Props): React.Node {
+  const { name } = props;
+  return (
+    <div>
+      <h1>Hello {name}</h1>
+    </div>
+  );
+}
+```
 
 ## Developer Productivity
 1. Nodemon
