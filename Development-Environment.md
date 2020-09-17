@@ -1,3 +1,13 @@
+# Tech Stack
+## Server:
+- __Language__: JS (Node.js) with Flow
+- __Framework__: Express
+- __Client-server communication__: Websockets (Socket.IO)
+
+## Client:
+- __Language__: JSX with Flow
+- __Framework__: React
+
 # Directory Structure
 ## Project root (`/`)
 The root folder simply houses all the config files we use for development, e.g. `package.json`, `webpack.config.js`, etc. We probably won't need to edit anything in here, unless we're installing packages or something.
@@ -11,19 +21,12 @@ Similarly, this is where all our server code will go. Our Express app (`/src/ser
 ## Compiled Client Code & Static Assets (`/dist`)
 This folder is for all the assets we want to be available on the client-side. The Express app serves everything inside the dist folder, so for example, if we had a file called `file.jpg` in this folder, we would be able to access it by going to `http://localhost:3000/file.jpg`. Currently there are two main files here: `index.html` (our landing page), and `main.js` (all our compiled React code that `index.html` uses).
 
-# Tech Stack
-## Server:
-- __Language__: JS (Node.js) with Flow
-- __Framework__: Express
-- __Client-server communication__: Websockets (Socket.IO)
-
-## Client:
-- __Language__: JSX with Flow
-- __Framework__: React
-
 # Tools
 ## Building the Project
 1. Webpack
+  - In the past, writing JS on the web mean either writing JS, or importing `.js` files, between `<script>` tags in HTML. This causes a lot of problems: for each third-party library we add, we need to add another `<script>` tag, import sizes are not optimized which can cause slow loading times, modular development is a bit harder since you might run into problems with scope collision, etc.
+  - Nowadays with `npm`, we're very used to writing client-side code in the modular manner that we write most other software projects. Webpack's job is to look at all the code we write in `src/client`, figure out the dependency graph, bundle our code all together into one `main.js` file, and optimize the bundle size.
+  - Every time you want to see your changes to client code, you'll need to run `npm run build` in terminal. Under the hood, this runs webpack and outputs a file in `/dist`. You can take a look at the `scripts` section in `/package.json`'s for more details.
 
 ## Code Quality
 1. Prettier
