@@ -1,6 +1,6 @@
 # Directory Structure
 ## Project root (`/`)
-The root folder simply houses all the config files we use for development, e.g. `package.json`, `webpack.config.js`, etc.
+The root folder simply houses all the config files we use for development, e.g. `package.json`, `webpack.config.js`, etc. We probably won't need to edit anything in here, unless we're installing packages or something.
 
 ## Client Code (`/src/client`)
 Currently there isn't much in here but this will be where all our React components are stored. All the code in here will eventually be compiled and bundled into a single `main.js` file (see __Compiled Client Code__ below).
