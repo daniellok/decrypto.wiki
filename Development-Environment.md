@@ -23,16 +23,16 @@ This folder is for all the assets we want to be available on the client-side. Th
 
 # Tools
 ## Building the Project
-1. Webpack
-  - In the past, writing JS on the web mean either writing JS, or importing `.js` files, between `<script>` tags in HTML. This causes a lot of problems: for each third-party library we add, we need to add another `<script>` tag, import sizes are not optimized which can cause slow loading times, modular development is a bit harder since you might run into problems with scope collision, etc.
-  - Nowadays with `npm`, we're very used to writing client-side code in the modular manner that we write most other software projects. Webpack's job is to look at all the code we write in `src/client`, figure out the dependency graph, bundle our code all together into one `main.js` file, and optimize the bundle size.
-  - Every time you want to see your changes to client code, you'll need to run `npm run build` in terminal. Under the hood, this runs webpack and outputs a file in `/dist`. You can take a look at the `scripts` section in `/package.json`'s for more details.
+### Webpack
+- In the past, writing JS on the web mean either writing JS, or importing `.js` files, between `<script>` tags in HTML. This causes a lot of problems: for each third-party library we add, we need to add another `<script>` tag, import sizes are not optimized which can cause slow loading times, modular development is a bit harder since you might run into problems with scope collision, etc.
+- Nowadays with `npm`, we're very used to writing client-side code in the modular manner that we write most other software projects. Webpack's job is to look at all the code we write in `src/client`, figure out the dependency graph, bundle our code all together into one `main.js` file, and optimize the bundle size.
+- Every time you want to see your changes to client code, you'll need to run `npm run build` in terminal. Under the hood, this runs webpack and outputs a file in `/dist`. You can take a look at the `scripts` section in `/package.json`'s for more details.
 
 ## Code Quality
-1. Prettier
-  - This is a code formatting tool. Instead of manually following style guides, we can just run `prettier` before we commit the code, and everything will be formatted nicely.
-2. Flow
-  - Flow is a static type-checker and a way to write type annotations in our code. JS (and the web in general) is notorious for everything being untyped and hard to figure out. With Flow, we can write stuff like:
+### Prettier
+- This is a code formatting tool. Instead of manually following style guides, we can just run `prettier` before we commit the code, and everything will be formatted nicely.
+### Flow
+- Flow is a static type-checker and a way to write type annotations in our code. JS (and the web in general) is notorious for everything being untyped and hard to figure out. With Flow, we can write stuff like:
 ```javascript
 type Props = {
   name: string,
@@ -47,12 +47,12 @@ function MainPage(props: Props): React.Node {
   );
 }
 ```
-  - Notice that we can declare our own custom types! This is great for React, because we no longer have to guess/remember what kind of props we're passing in.
-  - If you're using VSCode, there's an extension available that will tell you real-time if anything is typed incorrectly. If not, you can just run `flow` in the command line and it will give you any warnings/errors.
-  - Note: in order for the typechecker to work, we need to write `// @flow` at the top of all our files.
+- Notice that we can declare our own custom types! This is great for React, because we no longer have to guess/remember what kind of props we're passing in.
+- If you're using VSCode, there's an extension available that will tell you real-time if anything is typed incorrectly. If not, you can just run `flow` in the command line and it will give you any warnings/errors.
+- Note: in order for the typechecker to work, we need to write `// @flow` at the top of all our files.
 
 ## Developer Productivity
-1. Nodemon
-  - When we're developing/iterating quickly, we don't want to be manually running all these commands every time we make a small change. Nodemon is a program that watches our project directories for changes and automatically runs the commands for us every time it detects a change.
-  - To use this in server development, run `npm run start`. Nodemon will automatically restart the webserver every time you make a change to it.
-  - To use this in client development, run `npm run watch-client`. Nodemon will run webpack and rebuild the `main.js` file whenever there's a change in our React code.
+### Nodemon
+- When we're developing/iterating quickly, we don't want to be manually running all these commands every time we make a small change. Nodemon is a program that watches our project directories for changes and automatically runs the commands for us every time it detects a change.
+- To use this in server development, run `npm run start`. Nodemon will automatically restart the webserver every time you make a change to it.
+- To use this in client development, run `npm run watch-client`. Nodemon will run webpack and rebuild the `main.js` file whenever there's a change in our React code.
