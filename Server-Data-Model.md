@@ -31,6 +31,7 @@ The state and functions we'll need for each class in order to run a game
 | `teamA` | `Team` | `Team` object representing one of the two teams |
 | `teamB` | `Team` | `Team` class representing the other team |
 | `phase` | `gamePhase`* | enum representing the current phase of the game |
+| `roundCount` | `int` | Which round the game is on, used to determine when to stop |
 
 ```javascript
 type gamePhase = 'team-a-coding' 
