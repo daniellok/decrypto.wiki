@@ -18,6 +18,9 @@ Currently there isn't much in here but this will be where all our React componen
 ## Server Code (`/src/server`)
 Similarly, this is where all our server code will go. Our Express app (`/src/server/app.js`) is in this folder.
 
+## Common Code (`/src/common`)
+For stuff that we want to share between both the client and server. An example might be shared types/util functions.
+
 ## Compiled Client Code & Static Assets (`/dist`)
 This folder is for all the assets we want to be available on the client-side. The Express app serves everything inside the dist folder, so for example, if we had a file called `file.jpg` in this folder, we would be able to access it by going to `http://localhost:3000/file.jpg`. Currently there are two main files here: `index.html` (our landing page), and `main.js` (all our compiled React code that `index.html` uses).
 
