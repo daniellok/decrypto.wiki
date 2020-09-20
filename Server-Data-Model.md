@@ -60,3 +60,4 @@ type gamePhase = 'team-a-coding'
 | ---- | ---- | ----------- |
 | `id` | `string` | The player's nickname, which functions as an id within the context of the room |
 | `active` | `boolean` | Whether or not the user is still connected (e.g. they might disconnect and reconnect later, but if it's their turn to be codemaster they should be skipped) |
+| `codeGuess` | `Array<number>` | The player's guess for the current round's code |
