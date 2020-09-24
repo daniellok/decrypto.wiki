@@ -37,7 +37,7 @@ This folder is for all the assets we want to be available on the client-side. Th
 ## Code Quality
 ### Prettier ([docs](https://prettier.io/docs/en/index.html))
 - This is a code formatting tool. Instead of manually following style guides, we can just run `prettier` before we commit the code, and everything will be formatted nicely.
-### Flow ([docs](https://flow.org/en/docs/))
+### Flow ([docs](https://flow.org/en/docs/), see "Type Annotations" section for syntax)
 - Flow is a static type-checker and a way to write type annotations in our code. JS (and the web in general) is notorious for everything being untyped and hard to figure out. With Flow, we can write stuff like:
 ```javascript
 type Props = {
