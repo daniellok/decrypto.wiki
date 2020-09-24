@@ -26,15 +26,18 @@ This folder is for all the assets we want to be available on the client-side. Th
 
 # Tools
 ## Building the Project
-### Webpack
+### Webpack ([docs](https://webpack.js.org/concepts/), but not super helpful)
 - In the past, writing JS on the web mean either writing JS, or importing `.js` files, between `<script>` tags in HTML. This causes a lot of problems: for each third-party library we add, we need to add another `<script>` tag, import sizes are not optimized which can cause slow loading times, modular development is a bit harder since you might run into problems with scope collision, etc.
 - Nowadays with `npm`, we're very used to writing client-side code in the modular manner that we write most other software projects. Webpack's job is to look at all the code we write in `src/client`, figure out the dependency graph, bundle our code all together into one `main.js` file, and optimize the bundle size.
 - Every time you want to see your changes to client code, you'll need to run `npm run build` in terminal. Under the hood, this runs webpack and outputs a file in `/dist`. You can take a look at the `scripts` section in `/package.json`'s for more details.
+### Babel ([docs](https://babeljs.io/docs/en/))
+- The JS language is constantly evolving and adding new features, but browsers do not necessarily catch up as quickly. Babel is a compiler that converts new JS syntax (ES6) into old JS syntax.
+- We don't directly call Babel—we simply instruct Webpack to use it when bundling.
 
 ## Code Quality
 ### Prettier
 - This is a code formatting tool. Instead of manually following style guides, we can just run `prettier` before we commit the code, and everything will be formatted nicely.
-### Flow
+### Flow ([docs](https://flow.org/en/docs/))
 - Flow is a static type-checker and a way to write type annotations in our code. JS (and the web in general) is notorious for everything being untyped and hard to figure out. With Flow, we can write stuff like:
 ```javascript
 type Props = {
