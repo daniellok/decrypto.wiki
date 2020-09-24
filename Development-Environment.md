@@ -35,7 +35,7 @@ This folder is for all the assets we want to be available on the client-side. Th
 - We don't directly call Babel—we simply instruct Webpack to use it when bundling.
 
 ## Code Quality
-### Prettier
+### Prettier ([docs](https://prettier.io/docs/en/index.html))
 - This is a code formatting tool. Instead of manually following style guides, we can just run `prettier` before we commit the code, and everything will be formatted nicely.
 ### Flow ([docs](https://flow.org/en/docs/))
 - Flow is a static type-checker and a way to write type annotations in our code. JS (and the web in general) is notorious for everything being untyped and hard to figure out. With Flow, we can write stuff like:
