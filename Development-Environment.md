@@ -31,7 +31,7 @@ This folder is for all the assets we want to be available on the client-side. Th
 - Nowadays with `npm`, we're very used to writing client-side code in the modular manner that we write most other software projects. Webpack's job is to look at all the code we write in `src/client`, figure out the dependency graph, bundle our code all together into one `main.js` file, and optimize the bundle size.
 - Every time you want to see your changes to client code, you'll need to run `npm run build` in terminal. Under the hood, this runs webpack and outputs a file in `/dist`. You can take a look at the `scripts` section in `/package.json`'s for more details.
 ### Babel ([docs](https://babeljs.io/docs/en/))
-- The JS language is constantly evolving and adding new features, but browsers do not necessarily catch up as quickly. Babel is a compiler that converts new JS syntax (ES6) into old JS syntax.
+- The JS language is constantly evolving and adding new features, but browsers do not necessarily catch up as quickly. Babel is a compiler that converts new JS syntax (ES6+) into old JS syntax. It also handles non-JS syntax like [React's JSX](https://reactjs.org/docs/introducing-jsx.html).
 - We don't directly call Babel—we simply instruct Webpack to use it when bundling.
 
 ## Code Quality
