@@ -28,6 +28,7 @@ The state and functions we'll need for each class in order to run a game
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `id` | `string` | ID of the room, was thinking of just randomly generating a 4-letter code |
+| `playerList` | `Map<string, Player>` | Map of all players in the room |
 | `teamA` | `Team` | `Team` object representing one of the two teams |
 | `teamB` | `Team` | `Team` class representing the other team |
 | `phase` | `gamePhase`* | enum representing the current phase of the game |
@@ -47,7 +48,7 @@ type gamePhase = 'team-a-coding'
 ### Team
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `players` | `Map<string, Player>` | Map of all the players in the team. Keys of the map are the player IDs |
+| `teamPlayerList` | `Map<string, Player>` | Map of all the players in the team. Keys of the map are the player IDs |
 | `codemaster` | `Player` | The team's current codemaster |
 | `words` | `Array<string>` | An array of length 4, representing the team's words |
 | `code` | `Array<number>` | An array of length 3, representing the current code (e.g. `[4, 1, 2]`) |
@@ -60,4 +61,5 @@ type gamePhase = 'team-a-coding'
 | ---- | ---- | ----------- |
 | `id` | `string` | The player's nickname, which functions as an id within the context of the room |
 | `active` | `boolean` | Whether or not the user is still connected (e.g. they might disconnect and reconnect later, but if it's their turn to be codemaster they should be skipped) |
+| `conn` | `Socket` | Socket connection object for this client |
 | `codeGuess` | `Array<number>` | The player's guess for the current round's code |
